@@ -1,0 +1,84 @@
+   @import url("https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;600;700&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Google Sans", sans-serif;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+      }
+
+      #everything {
+        width: 90%;
+        max-width: 380px;
+        background: #ffffff;
+        border-radius: 14px;
+        overflow: hidden;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+      }
+
+      #navigation {
+        height: 60px;
+        background: #4f46e5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      #actualNavigation {
+        background: white;
+        color: #4f46e5;
+        padding: 8px 18px;
+        border-radius: 20px;
+        font-weight: 600;
+      }
+
+      #firstSection {
+        padding: 16px;
+        background: #f9fafb;
+      }
+
+      #forQuestions {
+        background: #1e3a8a;
+        border-radius: 10px;
+        padding: 14px;
+        color: white;
+        text-align: center;
+      }
+
+      #answeringSpring {
+        padding: 18px;
+        background: #f1f5f9;
+      }
+
+      #optionsHere {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .options {
+        padding: 12px;
+        border: none;
+        border-radius: 10px;
+        background: #111827;
+        color: white;
+        cursor: pointer;
+        transition: 0.25s;
+      }
+
+      .options:hover:not(:disabled) {
+        background: #4f46e5;
+      }
+
+      .options:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+      }
